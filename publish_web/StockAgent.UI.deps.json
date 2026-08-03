@@ -1,0 +1,77 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "StockAgent.UI/1.0.0": {
+        "dependencies": {
+          "VenEl.DynamicAgents.GenerativeUI": "1.0.5"
+        },
+        "runtime": {
+          "StockAgent.UI.dll": {}
+        }
+      },
+      "VenEl.DynamicAgents.Core/1.0.4": {
+        "dependencies": {
+          "YamlDotNet": "18.1.0"
+        },
+        "runtime": {
+          "lib/net10.0/VenEl.DynamicAgents.Core.dll": {
+            "assemblyVersion": "1.0.4.0",
+            "fileVersion": "1.0.4.0"
+          }
+        }
+      },
+      "VenEl.DynamicAgents.GenerativeUI/1.0.5": {
+        "dependencies": {
+          "VenEl.DynamicAgents.Core": "1.0.4"
+        },
+        "runtime": {
+          "lib/net10.0/VenEl.DynamicAgents.GenerativeUI.dll": {
+            "assemblyVersion": "1.0.5.0",
+            "fileVersion": "1.0.5.0"
+          }
+        }
+      },
+      "YamlDotNet/18.1.0": {
+        "runtime": {
+          "lib/net10.0/YamlDotNet.dll": {
+            "assemblyVersion": "18.0.0.0",
+            "fileVersion": "18.1.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "StockAgent.UI/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "VenEl.DynamicAgents.Core/1.0.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-wmLdCAoJgOchUiaMMdT8iuKRSVZg/L4veP9NuzUc/cNn3q5zlOQQSe4bbfDINAIFl3XlArMpEV7m1vsConY/Lw==",
+      "path": "venel.dynamicagents.core/1.0.4",
+      "hashPath": "venel.dynamicagents.core.1.0.4.nupkg.sha512"
+    },
+    "VenEl.DynamicAgents.GenerativeUI/1.0.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-edF4QtdsHpoPycR2/7t+VC/pMlfEHC4MR6k5BU96mCTYtjJ2grDmcZ903s9bFJitDMChI5rYkfJ34zst/oHbzg==",
+      "path": "venel.dynamicagents.generativeui/1.0.5",
+      "hashPath": "venel.dynamicagents.generativeui.1.0.5.nupkg.sha512"
+    },
+    "YamlDotNet/18.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-5K+9KFg2TdTl7VXv88Qzi/0lqK6JFoNP3lRuImPYGRV7K/QYklDyTrj4+A+KAki1JsQi6qKY+hDyY7d6WRqjrw==",
+      "path": "yamldotnet/18.1.0",
+      "hashPath": "yamldotnet.18.1.0.nupkg.sha512"
+    }
+  }
+}

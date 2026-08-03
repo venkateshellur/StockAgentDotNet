@@ -1,0 +1,12 @@
+/Users/venkateshellur/Venky/Git/StockAgentDotNet/StockAgent.Core/bin/Debug/net10.0/StockAgent.Core.deps.json
+/Users/venkateshellur/Venky/Git/StockAgentDotNet/StockAgent.Core/bin/Debug/net10.0/StockAgent.Core.dll
+/Users/venkateshellur/Venky/Git/StockAgentDotNet/StockAgent.Core/bin/Debug/net10.0/StockAgent.Core.pdb
+/Users/venkateshellur/Venky/Git/StockAgentDotNet/StockAgent.Core/obj/Debug/net10.0/StockAgent.Core.csproj.AssemblyReference.cache
+/Users/venkateshellur/Venky/Git/StockAgentDotNet/StockAgent.Core/obj/Debug/net10.0/StockAgent.Core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/venkateshellur/Venky/Git/StockAgentDotNet/StockAgent.Core/obj/Debug/net10.0/StockAgent.Core.AssemblyInfoInputs.cache
+/Users/venkateshellur/Venky/Git/StockAgentDotNet/StockAgent.Core/obj/Debug/net10.0/StockAgent.Core.AssemblyInfo.cs
+/Users/venkateshellur/Venky/Git/StockAgentDotNet/StockAgent.Core/obj/Debug/net10.0/StockAgent.Core.csproj.CoreCompileInputs.cache
+/Users/venkateshellur/Venky/Git/StockAgentDotNet/StockAgent.Core/obj/Debug/net10.0/StockAgent.Core.dll
+/Users/venkateshellur/Venky/Git/StockAgentDotNet/StockAgent.Core/obj/Debug/net10.0/refint/StockAgent.Core.dll
+/Users/venkateshellur/Venky/Git/StockAgentDotNet/StockAgent.Core/obj/Debug/net10.0/StockAgent.Core.pdb
+/Users/venkateshellur/Venky/Git/StockAgentDotNet/StockAgent.Core/obj/Debug/net10.0/ref/StockAgent.Core.dll

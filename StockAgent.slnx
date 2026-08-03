@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="StockAgent.Api/StockAgent.Api.csproj" />
+  <Project Path="StockAgent.Core/StockAgent.Core.csproj" />
+  <Project Path="StockAgent.UI/StockAgent.UI.csproj" />
+</Solution>

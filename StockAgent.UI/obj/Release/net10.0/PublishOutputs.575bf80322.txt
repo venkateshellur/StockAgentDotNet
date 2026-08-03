@@ -1,0 +1,10 @@
+/Users/venkateshellur/Venky/Git/StockAgentDotNet/publish_web/StockAgent.UI
+/Users/venkateshellur/Venky/Git/StockAgentDotNet/publish_web/appsettings.Development.json
+/Users/venkateshellur/Venky/Git/StockAgentDotNet/publish_web/appsettings.json
+/Users/venkateshellur/Venky/Git/StockAgentDotNet/publish_web/StockAgent.UI.dll
+/Users/venkateshellur/Venky/Git/StockAgentDotNet/publish_web/StockAgent.UI.runtimeconfig.json
+/Users/venkateshellur/Venky/Git/StockAgentDotNet/publish_web/StockAgent.UI.pdb
+/Users/venkateshellur/Venky/Git/StockAgentDotNet/publish_web/VenEl.DynamicAgents.Core.dll
+/Users/venkateshellur/Venky/Git/StockAgentDotNet/publish_web/VenEl.DynamicAgents.GenerativeUI.dll
+/Users/venkateshellur/Venky/Git/StockAgentDotNet/publish_web/YamlDotNet.dll
+/Users/venkateshellur/Venky/Git/StockAgentDotNet/publish_web/StockAgent.UI.deps.json
