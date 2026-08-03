@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: stockagent-api
+    env: docker
+    dockerfilePath: ./StockAgent.Api/Dockerfile
+    plan: free
+
+  - type: web
+    name: stockagent-ui
+    env: docker
+    dockerfilePath: ./StockAgent.UI/Dockerfile
+    plan: free
+    envVars:
+      - key: ApiBaseUrl
+        fromService:
+          type: web
+          name: stockagent-api
+          envVarKey: RENDER_EXTERNAL_URL
