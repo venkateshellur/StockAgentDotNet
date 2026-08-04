@@ -68,7 +68,14 @@ namespace StockAgent.Core.Agents
             var agent = _agentFactory.CreateAgent(agentConfig, llmClient, _logger, tools);
             
             string prompt = $"Please analyze the following stock tickers: {string.Join(", ", tickers)} for a period of {period}.";
-            analysisResult = await agent.ExecuteAsync(prompt);
+            try
+            {
+                analysisResult = await agent.ExecuteAsync(prompt);
+            }
+            catch (Exception ex)
+            {
+                analysisResult = "Analysis unavailable. Please ensure OpenAI__ApiKey is set in the environment variables. Error: " + ex.Message;
+            }
 
             return new Dictionary<string, object>
             {
@@ -131,7 +138,14 @@ namespace StockAgent.Core.Agents
             var tools = _toolRegistry.GetTools(agentConfig.Tools);
             var agent = _agentFactory.CreateAgent(agentConfig, llmClient, _logger, tools);
             
-            return await agent.ExecuteAsync(enrichedMessage);
+            try
+            {
+                return await agent.ExecuteAsync(enrichedMessage);
+            }
+            catch (Exception ex)
+            {
+                return "Chat unavailable. Please ensure OpenAI__ApiKey is set in the environment variables. Error: " + ex.Message;
+            }
         }
     }
 }
