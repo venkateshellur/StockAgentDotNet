@@ -35,5 +35,5 @@ fi
 echo "Token retrieved securely and injected into memory!"
 echo "Starting the .NET API..."
 
-# Start the application
-dotnet run --project StockAgent.Api
+# Start the application with hot-reload enabled for a seamless development experience
+dotnet watch run --project StockAgent.Api

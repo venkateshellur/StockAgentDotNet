@@ -87,15 +87,51 @@ namespace StockAgent.Core.Agents
                 Type = "GenerativeUI",
                 Provider = "OpenAI",
                 Model = Environment.GetEnvironmentVariable("OpenAI__Model") ?? "gpt-4o",
-                Persona = "You are a helpful AI financial assistant. Answer the user's questions about stocks and markets. Provide visual, HTML-based widgets when appropriate.",
+                Persona = "You are a helpful AI financial assistant. Answer the user's questions about stocks and markets. Provide visual, HTML-based widgets when appropriate. Use the provided context data to answer questions accurately without using placeholders.",
                 Tools = new List<string>()
             };
+
+            // Inject data into the prompt since the client doesn't natively execute tools
+            var contextData = "";
+            var provider = _providers.FirstOrDefault();
+            if (provider != null)
+            {
+                var possibleTickers = new[] { "AAPL", "MSFT", "GOOGL", "AMZN", "META", "NVDA", "TSLA" };
+                foreach (var t in possibleTickers)
+                {
+                    if (message.Contains(t, StringComparison.OrdinalIgnoreCase))
+                    {
+                        try
+                        {
+                            var data = await provider.GetStockDataAsync(t, "1d");
+                            if (data.TryGetValue("price", out var price))
+                            {
+                                contextData += $"\nCurrent {t} Data: Price=${price}";
+                                if (data.TryGetValue("previous_close", out var prev))
+                                {
+                                    var p = Convert.ToDouble(price);
+                                    var c = Convert.ToDouble(prev);
+                                    var change = ((p - c) / c) * 100;
+                                    contextData += $", Change={change:F2}%";
+                                }
+                            }
+                        }
+                        catch { }
+                    }
+                }
+            }
+
+            var enrichedMessage = message;
+            if (!string.IsNullOrEmpty(contextData))
+            {
+                enrichedMessage += "\n\n[System Context Data:]" + contextData;
+            }
 
             var llmClient = _llmClientFactory.GetClient(agentConfig);
             var tools = _toolRegistry.GetTools(agentConfig.Tools);
             var agent = _agentFactory.CreateAgent(agentConfig, llmClient, _logger, tools);
             
-            return await agent.ExecuteAsync(message);
+            return await agent.ExecuteAsync(enrichedMessage);
         }
     }
 }
