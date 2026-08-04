@@ -45,8 +45,8 @@ builder.Services.AddScoped<ILlmClientFactory>(sp =>
     var httpClientFactory = sp.GetRequiredService<IHttpClientFactory>();
     var httpClient = httpClientFactory.CreateClient("OpenAI");
     
-    var apiKey = config["OpenAI:ApiKey"];
-    var baseUrl = config["OpenAI:BaseUrl"];
+    var apiKey = config["OpenAI:ApiKey"] ?? string.Empty;
+    var baseUrl = config["OpenAI:BaseUrl"] ?? "https://api.openai.com/v1";
     
     var openAiClient = new VenEl.DynamicAgents.Infrastructure.Clients.OpenAiCompatibleClient(httpClient, apiKey, baseUrl);
     factory.RegisterProvider("OpenAI", openAiClient);
