@@ -42,14 +42,7 @@ window.initApp = function() {
         }
     }
 
-    // Launch Console
-    document.getElementById('launch-console-btn').addEventListener('click', async () => {
-        try {
-            await fetch(`${window.API_BASE_URL}/api/launch_console`, { method: 'POST' });
-        } catch (e) {
-            console.error("Failed to launch console:", e);
-        }
-    });
+    // Terminal Mode button removed
 
     // Main App state
     const getSelectedPeriod = () => document.querySelector('input[name="chart-period"]:checked')?.value || '1y';
