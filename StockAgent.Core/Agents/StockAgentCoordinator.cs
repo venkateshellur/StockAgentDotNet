@@ -57,7 +57,7 @@ namespace StockAgent.Core.Agents
                 Name = "Intelligent Stock Agent",
                 Type = "ReAct",
                 Provider = "OpenAI",
-                Model = "gpt-4o",
+                Model = Environment.GetEnvironmentVariable("OpenAI__Model") ?? "llama-3.1-70b-versatile",
                 Persona = "You are an intelligent financial AI agent. Your job is to analyze the historical stock trends for the requested tickers. You MUST return your response in Markdown, including a section titled '## Highlights'.",
                 Tools = new List<string> { "get_stock_data" }
             };
@@ -86,7 +86,7 @@ namespace StockAgent.Core.Agents
                 Name = "Intelligent Stock Agent",
                 Type = "GenerativeUI",
                 Provider = "OpenAI",
-                Model = "gpt-4o",
+                Model = Environment.GetEnvironmentVariable("OpenAI__Model") ?? "llama-3.1-70b-versatile",
                 Persona = "You are a helpful AI financial assistant. Answer the user's questions about stocks and markets. Provide visual, HTML-based widgets when appropriate.",
                 Tools = new List<string>()
             };

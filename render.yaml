@@ -4,6 +4,13 @@ services:
     env: docker
     dockerfilePath: ./StockAgent.Api/Dockerfile
     plan: free
+    envVars:
+      - key: OpenAI__ApiKey
+        sync: false
+      - key: OpenAI__BaseUrl
+        value: https://api.groq.com/openai/v1
+      - key: OpenAI__Model
+        value: llama-3.1-70b-versatile
 
   - type: web
     name: stockagent-ui
